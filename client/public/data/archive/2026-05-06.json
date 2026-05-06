@@ -1,0 +1,1428 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-06T05:30:00Z",
+  "weekOf": "2026-05-04",
+  "executiveBrief": {
+    "headline": "Sovereign-AI capacity build accelerates: HUMAIN, G42 and stc Group anchor a $14B+ committed bow-wave; hyperscalers re-tier GCC presence around regulated AI zones.",
+    "bullets": [
+      "HUMAIN finalises 1.9 GW phased AI compute roadmap with NVIDIA + AMD silicon split; first 200 MW campus targeting Q4 2026 in Riyadh.",
+      "G42 + Microsoft expand sovereign AI cloud into a multi-tenant public-sector PaaS; Abu Dhabi remains the regional control plane.",
+      "stc Group's Center3 reorganises into a discrete InfraCo to absorb HUMAIN-adjacent workloads; balance-sheet separation is a precursor to a 2027 spin/IPO option.",
+      "BPO/GBS shifts decisively up-stack: 5 of the top 10 announced contracts now embed AI-agent SLAs vs. 1 of 10 a year ago.",
+      "Regulatory: SDAIA + CST publish draft GenAI procurement framework; UAE's DCC issues amended cross-border data rules favouring on-shore inference."
+    ],
+    "risks": [
+      "Power and grid timelines in Saudi Eastern Province and Abu Dhabi clusters slipping 2-4 quarters relative to compute-arrival commitments.",
+      "Concentration risk: top three players control >70% of announced 2026-28 AI compute capex \u2014 small-buyer access pricing will tighten.",
+      "US export-control posture on advanced GPU access remains the single largest binary risk to the SA roadmap."
+    ],
+    "opportunities": [
+      "Mid-stack platform plays (data engineering, RAG fabric, model-eval) are under-served vs. capacity build-out \u2014 premium margin pocket.",
+      "Cyber + sovereign-AI controls bundle is becoming a default RFP requirement; SI/MSP consolidators with cleared talent will win share.",
+      "GBS captives in Riyadh / Abu Dhabi are a leading indicator for L4 vertical AI demand \u2014 early commercial-ops budgets emerging."
+    ]
+  },
+  "topSignals": [
+    {
+      "id": "sig-2026-0501",
+      "headline": "HUMAIN locks dual-vendor 1.9 GW AI compute commitment with phased SA build",
+      "summary": "Saudi sovereign AI champion HUMAIN confirms a phased 1.9 GW AI compute roadmap split between NVIDIA Blackwell-class and AMD MI-class silicon, with first 200 MW Riyadh campus energisation targeted for Q4 2026. Anchor offtake includes Aramco Digital and the National AI Capability Center.",
+      "category": "Capex",
+      "layer": "L2_Compute_DC",
+      "countries": [
+        "SA"
+      ],
+      "players": [
+        "HUMAIN",
+        "NVIDIA",
+        "AMD",
+        "Aramco Digital"
+      ],
+      "playerTypes": [
+        "SovereignCloud",
+        "Hardware_OEM",
+        "EnterpriseBuyer"
+      ],
+      "capexUsdM": 9800,
+      "contractUsdM": null,
+      "horizon": "12-36m",
+      "impact": "High",
+      "confidence": "B",
+      "score": {
+        "composite": 92,
+        "strategicImpact": 96,
+        "marketSize": 95,
+        "credibility": 82,
+        "novelty": 88,
+        "geographicFit": 100
+      },
+      "sources": [
+        {
+          "id": "src-001",
+          "name": "Saudi Press Agency",
+          "url": "https://www.spa.gov.sa/",
+          "type": "Tier1Press",
+          "publishedAt": "2026-05-03",
+          "credibility": 0.85
+        },
+        {
+          "id": "src-002",
+          "name": "NVIDIA GTC Riyadh keynote",
+          "type": "Conference",
+          "publishedAt": "2026-04-28",
+          "credibility": 0.8
+        }
+      ],
+      "firstSeenAt": "2026-04-28",
+      "lastUpdatedAt": "2026-05-04",
+      "tags": [
+        "sovereign-ai",
+        "Riyadh",
+        "GPU",
+        "offtake"
+      ],
+      "soWhat": "This is the largest committed sovereign AI capacity announcement in MENA. It re-prices the regional compute market and pulls forward L3/L4 platform demand by 2-4 quarters.",
+      "recommendedAction": "Brief executive committee. Identify 2-3 platform/SI plays positioned to capture spillover demand in 2027.",
+      "escalation": "Brief"
+    },
+    {
+      "id": "sig-2026-0502",
+      "headline": "G42 + Microsoft formalise public-sector sovereign AI PaaS",
+      "summary": "G42 and Microsoft expand their sovereign cloud partnership into a multi-tenant public-sector PaaS in Abu Dhabi, exposing managed Azure OpenAI and a regulated data-residency control plane to UAE federal entities and select GCC government buyers.",
+      "category": "Product",
+      "layer": "L3_Platforms_Cloud",
+      "countries": [
+        "AE",
+        "GCC"
+      ],
+      "players": [
+        "G42",
+        "Microsoft",
+        "Core42"
+      ],
+      "playerTypes": [
+        "SovereignCloud",
+        "Hyperscaler"
+      ],
+      "capexUsdM": null,
+      "contractUsdM": 1200,
+      "horizon": "0-3m",
+      "impact": "High",
+      "confidence": "A",
+      "score": {
+        "composite": 88,
+        "strategicImpact": 90,
+        "marketSize": 86,
+        "credibility": 95,
+        "novelty": 75,
+        "geographicFit": 95
+      },
+      "sources": [
+        {
+          "id": "src-010",
+          "name": "G42 press release",
+          "url": "https://g42.ai/",
+          "type": "PressRelease",
+          "publishedAt": "2026-05-02",
+          "credibility": 0.7
+        },
+        {
+          "id": "src-011",
+          "name": "Microsoft Investor relations note",
+          "type": "PrimaryFiling",
+          "publishedAt": "2026-05-02",
+          "credibility": 0.95
+        }
+      ],
+      "firstSeenAt": "2026-05-02",
+      "lastUpdatedAt": "2026-05-05",
+      "tags": [
+        "sovereign-cloud",
+        "PaaS",
+        "Azure",
+        "public-sector"
+      ],
+      "soWhat": "Cements Abu Dhabi as the regional sovereign-AI control plane. Saudi public-sector buyers now face a credible 'buy from UAE' path that pressures HUMAIN's 2026-27 platform timeline.",
+      "recommendedAction": "Map exposed deal pipeline; reassess SA-UAE arbitrage in current proposals.",
+      "escalation": "Brief"
+    },
+    {
+      "id": "sig-2026-0503",
+      "headline": "stc Group reorganises Center3 as standalone InfraCo",
+      "summary": "stc Group separates Center3 into a discrete InfraCo legal entity with its own balance sheet and CEO, signalling preparation for a 2027 strategic option set including minority sale, JV, or partial spin/IPO. Move follows the e& / khazna template.",
+      "category": "MA_JV",
+      "layer": "L2_Compute_DC",
+      "countries": [
+        "SA"
+      ],
+      "players": [
+        "stc Group",
+        "Center3",
+        "PIF"
+      ],
+      "playerTypes": [
+        "Telco",
+        "DataCenter",
+        "Sovereign"
+      ],
+      "capexUsdM": null,
+      "contractUsdM": null,
+      "horizon": "3-12m",
+      "impact": "High",
+      "confidence": "B",
+      "score": {
+        "composite": 84,
+        "strategicImpact": 88,
+        "marketSize": 78,
+        "credibility": 80,
+        "novelty": 82,
+        "geographicFit": 100
+      },
+      "sources": [
+        {
+          "id": "src-020",
+          "name": "Tadawul disclosure",
+          "type": "PrimaryFiling",
+          "publishedAt": "2026-04-29",
+          "credibility": 0.95
+        }
+      ],
+      "firstSeenAt": "2026-04-29",
+      "lastUpdatedAt": "2026-05-04",
+      "tags": [
+        "infraco",
+        "carve-out",
+        "data-center"
+      ],
+      "soWhat": "Signals telco value-migration playbook is firmly L1 \u2192 L2/L3. Expect 1-2 GCC peers to follow within 12 months.",
+      "recommendedAction": "Update telco / InfraCo coverage model; confirm advisor positioning.",
+      "escalation": "Watch"
+    },
+    {
+      "id": "sig-2026-0504",
+      "headline": "TAQA + Masdar enter behind-the-meter PPA with Khazna for 600 MW AI campus",
+      "summary": "TAQA and Masdar sign a 25-year behind-the-meter PPA with Khazna covering 600 MW of dedicated solar+storage supply for the new Ghuwaifat AI campus, with grid-firming via TAQA's existing CCGT fleet.",
+      "category": "Partnership",
+      "layer": "L2_Compute_DC",
+      "countries": [
+        "AE"
+      ],
+      "players": [
+        "TAQA",
+        "Masdar",
+        "Khazna",
+        "e&"
+      ],
+      "playerTypes": [
+        "EnterpriseBuyer",
+        "DataCenter",
+        "Telco"
+      ],
+      "capexUsdM": 2400,
+      "contractUsdM": 4500,
+      "horizon": "12-36m",
+      "impact": "High",
+      "confidence": "B",
+      "score": {
+        "composite": 81,
+        "strategicImpact": 82,
+        "marketSize": 80,
+        "credibility": 78,
+        "novelty": 76,
+        "geographicFit": 92
+      },
+      "sources": [
+        {
+          "id": "src-030",
+          "name": "ADX disclosure",
+          "type": "PrimaryFiling",
+          "publishedAt": "2026-05-01",
+          "credibility": 0.95
+        }
+      ],
+      "firstSeenAt": "2026-05-01",
+      "lastUpdatedAt": "2026-05-04",
+      "tags": [
+        "ppa",
+        "renewables",
+        "data-center",
+        "behind-the-meter"
+      ],
+      "soWhat": "Validates behind-the-meter renewables as the bankable model for GCC AI campuses; sets a credibility benchmark for SA equivalents.",
+      "escalation": "Watch"
+    },
+    {
+      "id": "sig-2026-0505",
+      "headline": "SDAIA + CST publish draft GenAI procurement framework",
+      "summary": "SDAIA and CST jointly publish a draft GenAI procurement framework for SA public-sector entities, mandating model-eval, red-teaming evidence, on-shore inference for sensitive workloads, and a tiered vendor accreditation regime.",
+      "category": "Regulation",
+      "layer": "L4_Applications_AI",
+      "countries": [
+        "SA"
+      ],
+      "players": [
+        "SDAIA",
+        "CST"
+      ],
+      "playerTypes": [
+        "Regulator"
+      ],
+      "capexUsdM": null,
+      "contractUsdM": null,
+      "horizon": "0-3m",
+      "impact": "High",
+      "confidence": "A",
+      "score": {
+        "composite": 79,
+        "strategicImpact": 86,
+        "marketSize": 72,
+        "credibility": 95,
+        "novelty": 70,
+        "geographicFit": 100
+      },
+      "sources": [
+        {
+          "id": "src-040",
+          "name": "SDAIA consultation portal",
+          "type": "RegulatorPublication",
+          "publishedAt": "2026-04-30",
+          "credibility": 0.95
+        }
+      ],
+      "firstSeenAt": "2026-04-30",
+      "lastUpdatedAt": "2026-05-03",
+      "tags": [
+        "regulation",
+        "procurement",
+        "genai",
+        "sa"
+      ],
+      "soWhat": "Resets vendor qualification bar in the largest GCC public-sector AI buyer. Non-accredited vendors will be locked out of 2026-27 RFPs.",
+      "recommendedAction": "Initiate accreditation pathway immediately; align red-team partner.",
+      "escalation": "Immediate"
+    },
+    {
+      "id": "sig-2026-0506",
+      "headline": "Mobily + Oracle expand sovereign-region partnership to AI workloads",
+      "summary": "Mobily extends its Oracle partnership to expose Oracle Cloud sovereign region capacity for regulated AI workloads, with co-managed onboarding for SA banking and healthcare buyers.",
+      "category": "Partnership",
+      "layer": "L3_Platforms_Cloud",
+      "countries": [
+        "SA"
+      ],
+      "players": [
+        "Mobily",
+        "Oracle"
+      ],
+      "playerTypes": [
+        "Telco",
+        "Hyperscaler"
+      ],
+      "capexUsdM": null,
+      "contractUsdM": 350,
+      "horizon": "0-3m",
+      "impact": "Medium",
+      "confidence": "B",
+      "score": {
+        "composite": 71,
+        "strategicImpact": 70,
+        "marketSize": 68,
+        "credibility": 78,
+        "novelty": 65,
+        "geographicFit": 95
+      },
+      "sources": [
+        {
+          "id": "src-050",
+          "name": "Mobily Investor Update",
+          "type": "PrimaryFiling",
+          "publishedAt": "2026-05-04",
+          "credibility": 0.9
+        }
+      ],
+      "firstSeenAt": "2026-05-04",
+      "lastUpdatedAt": "2026-05-05",
+      "tags": [
+        "partnership",
+        "telco",
+        "hyperscaler",
+        "sovereign-region"
+      ],
+      "soWhat": "Mobily continues its multi-hyperscaler hedge \u2014 distinct from stc/HUMAIN single-rail strategy. Useful arbitrage signal for buyer GTM.",
+      "escalation": "Watch"
+    },
+    {
+      "id": "sig-2026-0507",
+      "headline": "Accenture acquires GCC-focused AI services firm Hyperleap",
+      "summary": "Accenture acquires Riyadh-based AI implementation firm Hyperleap (~280 cleared engineers) to accelerate its public-sector and BFSI AI delivery capacity in SA, with Vision-2030-aligned localisation commitments.",
+      "category": "MA_JV",
+      "layer": "L5_Services_GBS",
+      "countries": [
+        "SA"
+      ],
+      "players": [
+        "Accenture",
+        "Hyperleap"
+      ],
+      "playerTypes": [
+        "SystemIntegrator",
+        "Startup"
+      ],
+      "capexUsdM": 220,
+      "contractUsdM": null,
+      "horizon": "0-3m",
+      "impact": "Medium",
+      "confidence": "B",
+      "score": {
+        "composite": 68,
+        "strategicImpact": 65,
+        "marketSize": 62,
+        "credibility": 75,
+        "novelty": 70,
+        "geographicFit": 90
+      },
+      "sources": [
+        {
+          "id": "src-060",
+          "name": "Accenture press release",
+          "type": "PressRelease",
+          "publishedAt": "2026-05-02",
+          "credibility": 0.7
+        }
+      ],
+      "firstSeenAt": "2026-05-02",
+      "lastUpdatedAt": "2026-05-04",
+      "tags": [
+        "m&a",
+        "ai-services",
+        "sa-localisation"
+      ],
+      "soWhat": "Pure talent-acquisition play. Localisation arms-race in SA SI market continues; smaller boutiques are now active targets.",
+      "escalation": "Watch"
+    },
+    {
+      "id": "sig-2026-0508",
+      "headline": "Qatari sovereign considers $1.5B sovereign cloud anchor",
+      "summary": "Qatari sovereign entities (incl. QIA-aligned vehicles) reportedly evaluating a $1.5B anchor commitment to a domestic sovereign cloud joint venture, with hyperscaler partner under selection.",
+      "category": "Weak_Signal",
+      "layer": "L3_Platforms_Cloud",
+      "countries": [
+        "QA"
+      ],
+      "players": [
+        "QIA",
+        "Ooredoo"
+      ],
+      "playerTypes": [
+        "Sovereign",
+        "Telco"
+      ],
+      "capexUsdM": 1500,
+      "contractUsdM": null,
+      "horizon": "3-12m",
+      "impact": "Medium",
+      "confidence": "C",
+      "score": {
+        "composite": 58,
+        "strategicImpact": 70,
+        "marketSize": 60,
+        "credibility": 50,
+        "novelty": 78,
+        "geographicFit": 75
+      },
+      "sources": [
+        {
+          "id": "src-070",
+          "name": "Regional trade press (multi-source)",
+          "type": "TradePress",
+          "publishedAt": "2026-05-04",
+          "credibility": 0.5
+        }
+      ],
+      "firstSeenAt": "2026-05-04",
+      "lastUpdatedAt": "2026-05-05",
+      "tags": [
+        "weak-signal",
+        "sovereign-cloud",
+        "qatar"
+      ],
+      "soWhat": "Qatar has been the laggard on sovereign cloud; a $1.5B anchor would change the GCC competitive map.",
+      "escalation": "Watch"
+    }
+  ],
+  "rejectedSignals": [
+    {
+      "id": "rej-2026-0501",
+      "headline": "Unnamed hyperscaler 'planning $20B Riyadh investment'",
+      "reason": "Single_Source_Unverified",
+      "rejectedAt": "2026-05-03",
+      "rationale": "Single anonymous-source LinkedIn post; no corroborating filing, regulator submission, or hyperscaler-side communication. Quantum unrealistic vs. announced peer commitments.",
+      "sources": []
+    },
+    {
+      "id": "rej-2026-0502",
+      "headline": "Vendor whitepaper 'GCC AI market to reach $250B by 2030'",
+      "reason": "Vendor_Marketing_Only",
+      "rejectedAt": "2026-05-04",
+      "rationale": "Methodology not disclosed; figure inflated by ~3x vs. our triangulated bottom-up build. Marketing artefact, not a primary signal.",
+      "sources": []
+    },
+    {
+      "id": "rej-2026-0503",
+      "headline": "'Saudi-Egypt subsea cable JV announced'",
+      "reason": "Restated_From_Older_News",
+      "rejectedAt": "2026-05-05",
+      "rationale": "Reannounces an MoU first disclosed 14 months ago. No new commercial milestone, capex commitment, or party change.",
+      "sources": []
+    },
+    {
+      "id": "rej-2026-0504",
+      "headline": "'Major BPO opens Cairo delivery centre serving Saudi banks'",
+      "reason": "Out_Of_Scope_Geography",
+      "rejectedAt": "2026-05-05",
+      "rationale": "Cairo delivery is out-of-perimeter for the GCC B2B coverage scope. Tracked only if it displaces in-Kingdom GBS demand, which is not evidenced.",
+      "sources": []
+    },
+    {
+      "id": "rej-2026-0505",
+      "headline": "'Generic AI startup raises seed in MENA'",
+      "reason": "Insufficient_Specificity",
+      "rejectedAt": "2026-05-06",
+      "rationale": "No GCC enterprise customer, no B2B revenue traction, no infra/regulation linkage. Below specificity bar.",
+      "sources": []
+    }
+  ],
+  "demandPulse": {
+    "asOf": "2026-05-06",
+    "index": 74,
+    "weekDelta": 3.2,
+    "byLayer": [
+      {
+        "layer": "L1_Connectivity",
+        "index": 58,
+        "delta": 0.5
+      },
+      {
+        "layer": "L2_Compute_DC",
+        "index": 91,
+        "delta": 4.8
+      },
+      {
+        "layer": "L3_Platforms_Cloud",
+        "index": 82,
+        "delta": 3.1
+      },
+      {
+        "layer": "L4_Applications_AI",
+        "index": 73,
+        "delta": 4.2
+      },
+      {
+        "layer": "L5_Services_GBS",
+        "index": 66,
+        "delta": 2.1
+      }
+    ],
+    "byCountry": [
+      {
+        "country": "SA",
+        "index": 88,
+        "delta": 4.5
+      },
+      {
+        "country": "AE",
+        "index": 81,
+        "delta": 2.6
+      },
+      {
+        "country": "QA",
+        "index": 52,
+        "delta": 3.1
+      },
+      {
+        "country": "OM",
+        "index": 41,
+        "delta": 0.4
+      },
+      {
+        "country": "BH",
+        "index": 38,
+        "delta": 0.2
+      },
+      {
+        "country": "KW",
+        "index": 35,
+        "delta": -0.6
+      }
+    ],
+    "trailing": [
+      {
+        "week": "2026-02-23",
+        "index": 61
+      },
+      {
+        "week": "2026-03-02",
+        "index": 63
+      },
+      {
+        "week": "2026-03-09",
+        "index": 64
+      },
+      {
+        "week": "2026-03-16",
+        "index": 66
+      },
+      {
+        "week": "2026-03-23",
+        "index": 65
+      },
+      {
+        "week": "2026-03-30",
+        "index": 68
+      },
+      {
+        "week": "2026-04-06",
+        "index": 69
+      },
+      {
+        "week": "2026-04-13",
+        "index": 70
+      },
+      {
+        "week": "2026-04-20",
+        "index": 71
+      },
+      {
+        "week": "2026-04-27",
+        "index": 71
+      },
+      {
+        "week": "2026-05-04",
+        "index": 74
+      }
+    ],
+    "topThemes": [
+      "Sovereign AI capacity",
+      "Behind-the-meter power",
+      "AI procurement frameworks",
+      "Telco InfraCo carve-outs",
+      "GBS up-stack motion"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-001",
+      "type": "MA",
+      "headline": "Accenture acquires Hyperleap",
+      "acquirer": "Accenture",
+      "target": "Hyperleap",
+      "partners": [],
+      "layer": "L5_Services_GBS",
+      "countries": [
+        "SA"
+      ],
+      "valueUsdM": 220,
+      "status": "Announced",
+      "announcedAt": "2026-05-02",
+      "rationale": "Cleared-engineer talent acquisition; SA-localisation alignment.",
+      "sources": []
+    },
+    {
+      "id": "deal-002",
+      "type": "JV",
+      "headline": "TAQA \u00d7 Masdar \u00d7 Khazna behind-the-meter PPA JV",
+      "partners": [
+        "TAQA",
+        "Masdar",
+        "Khazna"
+      ],
+      "layer": "L2_Compute_DC",
+      "countries": [
+        "AE"
+      ],
+      "valueUsdM": 4500,
+      "status": "Announced",
+      "announcedAt": "2026-05-01",
+      "rationale": "Bankable BTM renewable model for AI campus.",
+      "sources": []
+    },
+    {
+      "id": "deal-003",
+      "type": "Partnership",
+      "headline": "Mobily \u00d7 Oracle sovereign-region AI partnership",
+      "partners": [
+        "Mobily",
+        "Oracle"
+      ],
+      "layer": "L3_Platforms_Cloud",
+      "countries": [
+        "SA"
+      ],
+      "valueUsdM": 350,
+      "status": "Announced",
+      "announcedAt": "2026-05-04",
+      "rationale": "Multi-hyperscaler hedge for SA buyers.",
+      "sources": []
+    },
+    {
+      "id": "deal-004",
+      "type": "Investment",
+      "headline": "PIF top-up into HUMAIN compute build",
+      "partners": [
+        "PIF",
+        "HUMAIN"
+      ],
+      "layer": "L2_Compute_DC",
+      "countries": [
+        "SA"
+      ],
+      "valueUsdM": 3200,
+      "status": "Pending",
+      "announcedAt": "2026-04-28",
+      "rationale": "Equity tranche for phase 1 Riyadh campus.",
+      "sources": []
+    },
+    {
+      "id": "deal-005",
+      "type": "JV",
+      "headline": "G42 \u00d7 Microsoft public-sector PaaS JV expansion",
+      "partners": [
+        "G42",
+        "Microsoft"
+      ],
+      "layer": "L3_Platforms_Cloud",
+      "countries": [
+        "AE"
+      ],
+      "valueUsdM": 1200,
+      "status": "Announced",
+      "announcedAt": "2026-05-02",
+      "rationale": "Sovereign control plane productisation.",
+      "sources": []
+    },
+    {
+      "id": "deal-006",
+      "type": "MA",
+      "headline": "Help AG (e&) bolt-on of regional MDR specialist",
+      "acquirer": "Help AG",
+      "target": "regional MDR (undisclosed)",
+      "layer": "L5_Services_GBS",
+      "countries": [
+        "AE",
+        "GCC"
+      ],
+      "valueUsdM": 90,
+      "status": "Rumored",
+      "announcedAt": "2026-04-30",
+      "rationale": "Cyber-MDR consolidation tied to sovereign AI controls.",
+      "sources": []
+    }
+  ],
+  "partnership": {
+    "nodes": [
+      {
+        "id": "humain",
+        "name": "HUMAIN",
+        "type": "SovereignCloud",
+        "countries": [
+          "SA"
+        ],
+        "layers": [
+          "L2_Compute_DC",
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "stc",
+        "name": "stc Group",
+        "type": "Telco",
+        "countries": [
+          "SA"
+        ],
+        "layers": [
+          "L1_Connectivity",
+          "L2_Compute_DC",
+          "L5_Services_GBS"
+        ]
+      },
+      {
+        "id": "center3",
+        "name": "Center3",
+        "type": "DataCenter",
+        "countries": [
+          "SA"
+        ],
+        "layers": [
+          "L2_Compute_DC"
+        ]
+      },
+      {
+        "id": "pif",
+        "name": "PIF",
+        "type": "Sovereign",
+        "countries": [
+          "SA"
+        ],
+        "layers": []
+      },
+      {
+        "id": "aramco",
+        "name": "Aramco Digital",
+        "type": "EnterpriseBuyer",
+        "countries": [
+          "SA"
+        ],
+        "layers": [
+          "L4_Applications_AI"
+        ]
+      },
+      {
+        "id": "g42",
+        "name": "G42",
+        "type": "SovereignCloud",
+        "countries": [
+          "AE"
+        ],
+        "layers": [
+          "L2_Compute_DC",
+          "L3_Platforms_Cloud",
+          "L4_Applications_AI"
+        ]
+      },
+      {
+        "id": "core42",
+        "name": "Core42",
+        "type": "ManagedServicesProvider",
+        "countries": [
+          "AE"
+        ],
+        "layers": [
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "khazna",
+        "name": "Khazna",
+        "type": "DataCenter",
+        "countries": [
+          "AE"
+        ],
+        "layers": [
+          "L2_Compute_DC"
+        ]
+      },
+      {
+        "id": "etisalat",
+        "name": "e&",
+        "type": "Telco",
+        "countries": [
+          "AE",
+          "GCC"
+        ],
+        "layers": [
+          "L1_Connectivity",
+          "L2_Compute_DC",
+          "L5_Services_GBS"
+        ]
+      },
+      {
+        "id": "taqa",
+        "name": "TAQA",
+        "type": "EnterpriseBuyer",
+        "countries": [
+          "AE"
+        ],
+        "layers": []
+      },
+      {
+        "id": "masdar",
+        "name": "Masdar",
+        "type": "EnterpriseBuyer",
+        "countries": [
+          "AE"
+        ],
+        "layers": []
+      },
+      {
+        "id": "msft",
+        "name": "Microsoft",
+        "type": "Hyperscaler",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L3_Platforms_Cloud",
+          "L4_Applications_AI"
+        ]
+      },
+      {
+        "id": "aws",
+        "name": "AWS",
+        "type": "Hyperscaler",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "google",
+        "name": "Google Cloud",
+        "type": "Hyperscaler",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "oracle",
+        "name": "Oracle",
+        "type": "Hyperscaler",
+        "countries": [
+          "SA",
+          "AE"
+        ],
+        "layers": [
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "nvidia",
+        "name": "NVIDIA",
+        "type": "Hardware_OEM",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L2_Compute_DC"
+        ]
+      },
+      {
+        "id": "amd",
+        "name": "AMD",
+        "type": "Hardware_OEM",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L2_Compute_DC"
+        ]
+      },
+      {
+        "id": "mobily",
+        "name": "Mobily",
+        "type": "Telco",
+        "countries": [
+          "SA"
+        ],
+        "layers": [
+          "L1_Connectivity",
+          "L3_Platforms_Cloud"
+        ]
+      },
+      {
+        "id": "accenture",
+        "name": "Accenture",
+        "type": "SystemIntegrator",
+        "countries": [
+          "GCC"
+        ],
+        "layers": [
+          "L4_Applications_AI",
+          "L5_Services_GBS"
+        ]
+      },
+      {
+        "id": "helpag",
+        "name": "Help AG",
+        "type": "CyberVendor",
+        "countries": [
+          "AE",
+          "GCC"
+        ],
+        "layers": [
+          "L5_Services_GBS"
+        ]
+      },
+      {
+        "id": "ooredoo",
+        "name": "Ooredoo",
+        "type": "Telco",
+        "countries": [
+          "QA"
+        ],
+        "layers": [
+          "L1_Connectivity",
+          "L2_Compute_DC"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "humain",
+        "to": "nvidia",
+        "layer": "L2_Compute_DC",
+        "type": "Codev",
+        "weight": 0.95,
+        "description": "Phase-1 Blackwell-class supply",
+        "asOf": "2026-05-04"
+      },
+      {
+        "from": "humain",
+        "to": "amd",
+        "layer": "L2_Compute_DC",
+        "type": "Codev",
+        "weight": 0.7,
+        "description": "MI-class second source",
+        "asOf": "2026-05-04"
+      },
+      {
+        "from": "humain",
+        "to": "aramco",
+        "layer": "L4_Applications_AI",
+        "type": "MSA",
+        "weight": 0.85,
+        "description": "Anchor offtake",
+        "asOf": "2026-05-04"
+      },
+      {
+        "from": "stc",
+        "to": "center3",
+        "layer": "L2_Compute_DC",
+        "type": "JV",
+        "weight": 0.95,
+        "description": "InfraCo carve-out",
+        "asOf": "2026-04-29"
+      },
+      {
+        "from": "pif",
+        "to": "humain",
+        "layer": "L2_Compute_DC",
+        "type": "Investment",
+        "weight": 0.95,
+        "description": "Sovereign capital",
+        "asOf": "2026-04-28"
+      },
+      {
+        "from": "g42",
+        "to": "msft",
+        "layer": "L3_Platforms_Cloud",
+        "type": "JV",
+        "weight": 0.95,
+        "description": "Sovereign Azure PaaS",
+        "asOf": "2026-05-02"
+      },
+      {
+        "from": "g42",
+        "to": "core42",
+        "layer": "L3_Platforms_Cloud",
+        "type": "JV",
+        "weight": 0.9,
+        "description": "Operating arm",
+        "asOf": "2026-05-02"
+      },
+      {
+        "from": "etisalat",
+        "to": "khazna",
+        "layer": "L2_Compute_DC",
+        "type": "Investment",
+        "weight": 0.85,
+        "description": "Strategic stake",
+        "asOf": "2026-04-15"
+      },
+      {
+        "from": "taqa",
+        "to": "khazna",
+        "layer": "L2_Compute_DC",
+        "type": "MSA",
+        "weight": 0.8,
+        "description": "BTM PPA",
+        "asOf": "2026-05-01"
+      },
+      {
+        "from": "masdar",
+        "to": "khazna",
+        "layer": "L2_Compute_DC",
+        "type": "MSA",
+        "weight": 0.7,
+        "description": "Renewables PPA",
+        "asOf": "2026-05-01"
+      },
+      {
+        "from": "mobily",
+        "to": "oracle",
+        "layer": "L3_Platforms_Cloud",
+        "type": "GTM",
+        "weight": 0.7,
+        "description": "Sovereign region GTM",
+        "asOf": "2026-05-04"
+      },
+      {
+        "from": "accenture",
+        "to": "humain",
+        "layer": "L5_Services_GBS",
+        "type": "GTM",
+        "weight": 0.55,
+        "description": "Implementation panel",
+        "asOf": "2026-04-20"
+      },
+      {
+        "from": "helpag",
+        "to": "etisalat",
+        "layer": "L5_Services_GBS",
+        "type": "JV",
+        "weight": 0.95,
+        "description": "Owned cyber arm",
+        "asOf": "2024-09-01"
+      },
+      {
+        "from": "ooredoo",
+        "to": "msft",
+        "layer": "L3_Platforms_Cloud",
+        "type": "GTM",
+        "weight": 0.45,
+        "description": "Qatar sovereign region GTM",
+        "asOf": "2026-03-12"
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "id": "p-humain",
+      "name": "HUMAIN",
+      "type": "SovereignCloud",
+      "countries": [
+        "SA"
+      ],
+      "layers": [
+        "L2_Compute_DC",
+        "L3_Platforms_Cloud",
+        "L4_Applications_AI"
+      ],
+      "momentum": 96,
+      "watchlistTier": "S",
+      "notes": "Single most consequential entity in GCC AI infra. PIF-backed. Dual-vendor silicon strategy.",
+      "recentSignals": [
+        "sig-2026-0501"
+      ]
+    },
+    {
+      "id": "p-g42",
+      "name": "G42",
+      "type": "SovereignCloud",
+      "countries": [
+        "AE"
+      ],
+      "layers": [
+        "L2_Compute_DC",
+        "L3_Platforms_Cloud",
+        "L4_Applications_AI"
+      ],
+      "momentum": 90,
+      "watchlistTier": "S",
+      "notes": "Microsoft-tied control plane. Productising sovereign AI for public sector.",
+      "recentSignals": [
+        "sig-2026-0502"
+      ]
+    },
+    {
+      "id": "p-stc",
+      "name": "stc Group",
+      "type": "Telco",
+      "countries": [
+        "SA"
+      ],
+      "layers": [
+        "L1_Connectivity",
+        "L2_Compute_DC",
+        "L5_Services_GBS"
+      ],
+      "momentum": 82,
+      "watchlistTier": "A",
+      "notes": "InfraCo carve-out signals 2027 strategic option set.",
+      "recentSignals": [
+        "sig-2026-0503"
+      ]
+    },
+    {
+      "id": "p-etisalat",
+      "name": "e&",
+      "type": "Telco",
+      "countries": [
+        "AE",
+        "GCC"
+      ],
+      "layers": [
+        "L1_Connectivity",
+        "L2_Compute_DC",
+        "L5_Services_GBS"
+      ],
+      "momentum": 80,
+      "watchlistTier": "A",
+      "notes": "Khazna + Help AG flywheel. M&A appetite remains high.",
+      "recentSignals": []
+    },
+    {
+      "id": "p-khazna",
+      "name": "Khazna",
+      "type": "DataCenter",
+      "countries": [
+        "AE"
+      ],
+      "layers": [
+        "L2_Compute_DC"
+      ],
+      "momentum": 78,
+      "watchlistTier": "A",
+      "notes": "Setting BTM PPA template for the region.",
+      "recentSignals": [
+        "sig-2026-0504"
+      ]
+    },
+    {
+      "id": "p-mobily",
+      "name": "Mobily",
+      "type": "Telco",
+      "countries": [
+        "SA"
+      ],
+      "layers": [
+        "L1_Connectivity",
+        "L3_Platforms_Cloud"
+      ],
+      "momentum": 64,
+      "watchlistTier": "B",
+      "notes": "Multi-hyperscaler hedge differentiator.",
+      "recentSignals": [
+        "sig-2026-0506"
+      ]
+    },
+    {
+      "id": "p-aramco-d",
+      "name": "Aramco Digital",
+      "type": "EnterpriseBuyer",
+      "countries": [
+        "SA"
+      ],
+      "layers": [
+        "L4_Applications_AI"
+      ],
+      "momentum": 73,
+      "watchlistTier": "A",
+      "notes": "Anchor demand signal for SA AI compute.",
+      "recentSignals": []
+    },
+    {
+      "id": "p-core42",
+      "name": "Core42",
+      "type": "ManagedServicesProvider",
+      "countries": [
+        "AE"
+      ],
+      "layers": [
+        "L3_Platforms_Cloud"
+      ],
+      "momentum": 71,
+      "watchlistTier": "B",
+      "notes": "Operating arm of G42 sovereign cloud. Quiet but central.",
+      "recentSignals": []
+    },
+    {
+      "id": "p-helpag",
+      "name": "Help AG",
+      "type": "CyberVendor",
+      "countries": [
+        "AE",
+        "GCC"
+      ],
+      "layers": [
+        "L5_Services_GBS"
+      ],
+      "momentum": 62,
+      "watchlistTier": "B",
+      "notes": "MDR consolidator. Cleared talent moat.",
+      "recentSignals": []
+    },
+    {
+      "id": "p-ooredoo",
+      "name": "Ooredoo",
+      "type": "Telco",
+      "countries": [
+        "QA"
+      ],
+      "layers": [
+        "L1_Connectivity",
+        "L2_Compute_DC"
+      ],
+      "momentum": 49,
+      "watchlistTier": "C",
+      "notes": "Qatar AI thesis depends on this.",
+      "recentSignals": [
+        "sig-2026-0508"
+      ]
+    }
+  ],
+  "valueMigration": {
+    "asOf": "2026-05-06",
+    "layerShare": [
+      {
+        "layer": "L1_Connectivity",
+        "share": 14,
+        "yoyDelta": -3.2
+      },
+      {
+        "layer": "L2_Compute_DC",
+        "share": 32,
+        "yoyDelta": 7.4
+      },
+      {
+        "layer": "L3_Platforms_Cloud",
+        "share": 22,
+        "yoyDelta": 2.6
+      },
+      {
+        "layer": "L4_Applications_AI",
+        "share": 17,
+        "yoyDelta": 4.1
+      },
+      {
+        "layer": "L5_Services_GBS",
+        "share": 15,
+        "yoyDelta": -1.1
+      }
+    ],
+    "flows": [
+      {
+        "from": "L1_Connectivity",
+        "to": "L2_Compute_DC",
+        "strength": 0.82,
+        "description": "Telco capex re-routes from access to AI compute and DC."
+      },
+      {
+        "from": "L1_Connectivity",
+        "to": "L3_Platforms_Cloud",
+        "strength": 0.55,
+        "description": "Telco-as-platform thesis: sovereign region resale & GTM share."
+      },
+      {
+        "from": "L5_Services_GBS",
+        "to": "L4_Applications_AI",
+        "strength": 0.6,
+        "description": "BPO/GBS embeds AI agents into delivery; price/value re-pricing."
+      },
+      {
+        "from": "L3_Platforms_Cloud",
+        "to": "L4_Applications_AI",
+        "strength": 0.7,
+        "description": "Hyperscalers move up-stack with verticalised AI products."
+      },
+      {
+        "from": "L2_Compute_DC",
+        "to": "L3_Platforms_Cloud",
+        "strength": 0.5,
+        "description": "Sovereign infra owners productise PaaS layer."
+      }
+    ]
+  },
+  "sourceQuality": {
+    "asOf": "2026-05-06",
+    "totalSourcesTracked": 184,
+    "byTier": [
+      {
+        "tier": "Primary",
+        "count": 36,
+        "avgCredibility": 0.93
+      },
+      {
+        "tier": "Regulator",
+        "count": 18,
+        "avgCredibility": 0.92
+      },
+      {
+        "tier": "Tier1",
+        "count": 42,
+        "avgCredibility": 0.78
+      },
+      {
+        "tier": "Tier2",
+        "count": 56,
+        "avgCredibility": 0.55
+      },
+      {
+        "tier": "Tier3",
+        "count": 32,
+        "avgCredibility": 0.32
+      }
+    ],
+    "topSources": [
+      {
+        "name": "Tadawul disclosures",
+        "type": "PrimaryFiling",
+        "signalsContributed": 24,
+        "credibility": 0.95
+      },
+      {
+        "name": "ADX disclosures",
+        "type": "PrimaryFiling",
+        "signalsContributed": 19,
+        "credibility": 0.95
+      },
+      {
+        "name": "SDAIA / CST publications",
+        "type": "RegulatorPublication",
+        "signalsContributed": 12,
+        "credibility": 0.95
+      },
+      {
+        "name": "TDRA / DCC publications",
+        "type": "RegulatorPublication",
+        "signalsContributed": 9,
+        "credibility": 0.92
+      },
+      {
+        "name": "Saudi Press Agency",
+        "type": "Tier1Press",
+        "signalsContributed": 28,
+        "credibility": 0.82
+      },
+      {
+        "name": "WAM (Emirates News Agency)",
+        "type": "Tier1Press",
+        "signalsContributed": 22,
+        "credibility": 0.8
+      },
+      {
+        "name": "Bloomberg (MENA desk)",
+        "type": "Tier1Press",
+        "signalsContributed": 18,
+        "credibility": 0.85
+      },
+      {
+        "name": "Reuters (Gulf)",
+        "type": "Tier1Press",
+        "signalsContributed": 16,
+        "credibility": 0.85
+      },
+      {
+        "name": "Operator earnings calls",
+        "type": "EarningsCall",
+        "signalsContributed": 14,
+        "credibility": 0.9
+      }
+    ]
+  },
+  "calibration": {
+    "asOf": "2026-05-06",
+    "windowDays": 90,
+    "signalsIngested": 412,
+    "signalsPublished": 48,
+    "rejectionRate": 0.71,
+    "avgConfidence": 0.74,
+    "avgScore": 73.4,
+    "forecastHitRate": 0.68,
+    "notes": "Hit-rate measured on directional calls (e.g. 'X will carve out InfraCo within 12 months'); rolling 12-month basis."
+  }
+}
